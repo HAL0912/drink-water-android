@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Drink Water</string>
+    <string name="channel_name">Hydration Reminder</string>
+    <string name="channel_description">Periodic reminders to drink water</string>
+</resources>

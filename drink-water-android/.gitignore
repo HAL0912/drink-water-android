@@ -1,0 +1,28 @@
+# Built files
+/build/
+/app/build/
+*.apk
+*.aab
+*.dex
+*.class
+
+# Generated
+bin/
+gen/
+out/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keystore
+*.jks
+*.keystore

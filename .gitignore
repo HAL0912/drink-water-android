@@ -1,0 +1,29 @@
+# ── Rust / Tauri ──────────────────────────────────
+drink-water/src-tauri/target/
+
+# ── Node / Frontend ───────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# ── Android ───────────────────────────────────────
+drink-water-android/.gradle/
+drink-water-android/build/
+drink-water-android/app/build/
+drink-water-android/local.properties
+drink-water-android/*.apk
+drink-water-android/*.aab
+drink-water-android/.idea/
+drink-water-android/captures/
+
+# ── IDE ───────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+
+# ── OS ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
